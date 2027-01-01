@@ -145,3 +145,6 @@ img,svg{max-width:100%}
 .trust{grid-template-columns:1fr}
 .panel-foot{flex-wrap:wrap;row-gap:8px}
 }
+.sh-logo{width:26px;height:26px;object-fit:cover;border-radius:7px;vertical-align:-7px}
+html[data-theme="light"] .sh-dark{display:none}
+html[data-theme="dark"] .sh-light{display:none}
