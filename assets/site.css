@@ -130,3 +130,6 @@ h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.1
 .network-row{display:flex;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:.95rem}
 .network-row b{color:var(--text)}
 @media (max-width:560px){.offer-tiles{grid-template-columns:1fr}.foot-slim nav{margin:0}}
+.art img,.panel-strip img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-art{padding:0}
+.hero-art img{width:100%;height:100%;min-height:340px;object-fit:cover;display:block}
