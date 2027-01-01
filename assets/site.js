@@ -37,3 +37,15 @@
     }
   });
 })();
+
+/* Runtime base URL fallback: canonical and share URLs follow the live host,
+   so a custom domain switch stays correct even before a rebuild lands. */
+(function(){
+  try{
+    var here=window.location.origin+window.location.pathname;
+    var canon=document.querySelector('link[rel="canonical"]');
+    if(canon&&canon.href!==here){canon.href=here;}
+    var og=document.querySelector('meta[property="og:url"]');
+    if(og&&og.content!==here){og.content=here;}
+  }catch(e){}
+})();

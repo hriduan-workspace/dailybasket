@@ -44,6 +44,25 @@ GitHub Pages from the main branch root. Custom domain skipped for now by
 Hriduan direction on 1 January 2027. Live URL:
 https://rdxsiam717-bot.github.io/dailybasket/
 
+## Custom domain switch, one place
+
+`site.config.json` holds the single central `base_url`. Canonical tags,
+Open Graph URLs, sitemap, robots, structured data and share links all
+generate from that one value. Internal links stay clean and relative.
+A runtime fallback in `assets/site.js` also points canonical and share
+URLs at the live host in real time.
+
+When the custom domain and hosting are ready:
+
+1. Change `base_url` in `site.config.json` to the new domain.
+2. Rebuild the pages from the generator.
+3. Redeploy.
+
+Every public URL updates immediately and consistently. Nothing else
+changes. The switch path was tested with a sample domain on
+1 January 2027: canonicals, sitemap, robots and 404 links moved with
+zero old-host remnants.
+
 ## Interlinks
 
 Fawzia Agro is the farm supply partner. SwiftHaul is the delivery partner.
