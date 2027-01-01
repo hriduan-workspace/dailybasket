@@ -1,0 +1,20 @@
+/* DailyBasket Garden Estate tokens, sampled from the approved concept.
+   Dark: deep forest, graphite green, lime, amber.
+   Light: mint, ivory, forest. Identical modules in both themes. */
+:root{
+  --bg:#f4f8ec; --surface:#ffffff; --surface-2:#eaf3dc; --text:#14301f;
+  --muted:#43594a; --accent:#2e7d32; --lime:#a8d93a; --lime-ink:#17300f;
+  --amber:#b96f12; --border:#cfdec0; --focus:#1b5e20;
+  --hero-grad:linear-gradient(135deg,#e6f2d2,#cfe8ae 55%,#a8d93a);
+  --card-shadow:0 10px 30px rgba(20,48,31,.10);
+  --radius:22px; --radius-lg:34px;
+  --font-serif:Georgia,"Times New Roman",serif;
+  --font-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0a1f14; --surface:#10291b; --surface-2:#16351f; --text:#f2f7ee;
+  --muted:#b9cbb4; --accent:#a8d93a; --lime:#b7e04a; --lime-ink:#17300f;
+  --amber:#e8a33d; --border:#2a4a33; --focus:#b7e04a;
+  --hero-grad:linear-gradient(135deg,#16351f,#1e4a2a 55%,#3d7a2e);
+  --card-shadow:0 10px 30px rgba(0,0,0,.35);
+}
