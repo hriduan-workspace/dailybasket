@@ -94,3 +94,39 @@ footer.site{margin-top:4rem;border-top:1px solid var(--border);background:var(--
 }
 @media (max-width:480px){.grid.c4{grid-template-columns:1fr}.foot{grid-template-columns:1fr}body{font-size:1rem}.wrap{padding:0 1rem}}
 @media (min-width:1800px){.wrap{max-width:1500px}body{font-size:1.2rem}}
+
+/* Concept-precision layer: Garden Estate module matching */
+.icon-btn{background:transparent;border:0;color:var(--text);min-width:48px;min-height:48px;cursor:pointer;font-size:1.15rem;display:inline-grid;place-items:center;text-decoration:none}
+h1 em{position:relative;display:inline-block}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.08em;height:.14em;border-radius:999px;
+  background:linear-gradient(90deg,var(--lime),var(--amber));transform:rotate(-1.2deg)}
+.trust div{border-left:0;padding-left:0;display:flex;gap:.6rem;align-items:flex-start}
+.trust .badge{width:38px;height:38px;flex:none;border-radius:50%;background:var(--surface-2);
+  border:1px solid var(--border);display:grid;place-items:center;color:var(--accent)}
+.trust .badge svg{width:20px;height:20px}
+.hero-chip{display:flex;gap:1rem;align-items:center;backdrop-filter:blur(6px)}
+.hero-chip .concept{margin-left:auto;color:var(--muted);border-left:1px solid var(--border);padding-left:1rem}
+.card.flush{padding:0;overflow:hidden}
+.card.flush .art{height:150px;border-radius:0;margin:0;position:relative}
+.card.flush .art .tag{position:absolute;top:.7rem;right:.7rem;background:var(--surface);box-shadow:var(--card-shadow)}
+.card.flush .body{padding:1.2rem 1.4rem 1.4rem;position:relative}
+.card .badge{width:44px;height:44px;border-radius:50%;background:var(--surface-2);border:1px solid var(--border);
+  display:grid;place-items:center;color:var(--accent);margin-top:-3.2rem;position:relative;z-index:2}
+.card .badge svg{width:24px;height:24px}
+.panel-strip{height:120px;position:relative;overflow:hidden}
+.panel-strip svg{width:100%;height:100%;display:block}
+.panel-strip .tag{position:absolute;top:.7rem;right:.7rem;background:var(--surface);color:var(--text);
+  border:1px solid var(--border);border-radius:999px;padding:.15rem .7rem;font-size:.8rem;font-weight:700;box-shadow:var(--card-shadow)}
+.offer-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1rem}
+.offer-tiles div{background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:.7rem;text-align:center}
+.offer-tiles b{display:block;font-family:var(--font-serif)}
+.offer-tiles span{color:var(--muted);font-size:.88rem}
+.card-foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:1rem;color:var(--muted)}
+.foot-slim{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;padding:1.2rem 0}
+.foot-slim nav{display:flex;gap:1.1rem;flex-wrap:wrap;margin:0 auto}
+.foot-slim nav a{color:var(--muted);text-decoration:none}
+.foot-slim nav a:hover{color:var(--accent)}
+.domain-pill{border:1px solid var(--border);border-radius:999px;padding:.45rem 1rem;color:var(--text);text-decoration:none;font-weight:600}
+.network-row{display:flex;gap:1rem;flex-wrap:wrap;padding:1rem 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:.95rem}
+.network-row b{color:var(--text)}
+@media (max-width:560px){.offer-tiles{grid-template-columns:1fr}.foot-slim nav{margin:0}}
